@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scret</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="icon-container">🔑</div>
+            <h1>Hey there! 🌸</h1>
+            <p>Please enter the secret key to unlock... 🔐</p>
+            <input type="password" id="secretKey" placeholder="Enter key..." autofocus />
+            <button onclick="checkKey()">Unlock 💖</button>
+            <p id="errorMessage" class="error-message"></p>
+        </div>
+        <audio id="bgMusic" loop>
+            <source src="Tum Ho - Rockstar-(DJMaza).mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click the clips 💌</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="clips-container">
+        <h1>Click you 💌</h1>
+        <div class="grid-layout">
+            <!-- Card 1 -->
+            <div class="clip-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="5.png" class="clip-image">
+
+                    </div>
+                    <div class="card-back">
+                        <p>Your smile isn’t just beautiful… it gives me strength on my hardest days and peace on my
+                            quiet nights. 💖</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="clip-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="1.png" class="clip-image">
+
+                    </div>
+                    <div class="card-back">
+                        <p>Out of all the notifications in this world, you are the only one my heart waits for.🌸</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="clip-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="2.png" class="clip-image">
+
+                    </div>
+                    <div class="card-back">
+                        <p>With you, even chaos feels calm, and even fear feels safe. You are my soft place to land.🫶
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="clip-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="3.png" class="clip-image">
+
+                    </div>
+                    <div class="card-back">
+                        <p>You don’t just make my days magical… you make my ordinary moments feel like memories I never
+                            want to forget.✨</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="clip-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="4.png" class="clip-image">
+
+                    </div>
+                    <div class="card-back">
+                        <p>Your presence is not just comfort — it feels like home, like warmth, like something my soul
+                            recognizes.💕</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="clip-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="6.jpg" class="clip-image">
+
+
+                    </div>
+                    <div class="card-back">
+                        <p>Even in silence, being with you feels complete… like nothing is missing when you’re near.🏡💗
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="index.html" class="btn" style="background-color: #ffb6c1;">Home 🏠</a>
+        </div>
+        <audio id="bgMusic" loop autoplay>
+            <source src="Tum Ho - Rockstar-(DJMaza).mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        function flipCard(card) {
+            card.classList.toggle('flipped');
+        }
+    </script>
+</body>
+
+</html>
